@@ -1,9 +1,9 @@
 {
-  "version": "2.81",
+  "version": "3.41",
   "news": [
-    "🔒 집수리: 🎭 퇴근길 극장 대본 · 기록(theater.json · theater_ep1.txt)과 _백업 파일은 친구에게 보내지 않아요"
+    "🧹 미니어처 공방: [내용 지우기]로 화면을 깨끗하게 비우고 새로 시작해요 (만든 기록은 그대로 남아요)"
   ],
-  "sha256": "32c9a526d0ed0869c77b00569da0c7a35b582c43a5c57aac47e63be47dc99a29",
-  "size": 37377918,
+  "sha256": "ada9c35b2a0058d8ceb320e8d4c9c5b1a2f1f3c82768c96bf60cadc43ec1a386",
+  "size": 37454134,
   "asset": "update.zip"
 }
